@@ -1,4 +1,4 @@
-# Hi, I'm kY3He4er 👋
+# Hi, I'm Illya aka kY3He4er 👋
 
 I'm building practical data analytics skills around **SQL, Python, pandas and data visualization**, with a professional background in logistics and operations.
 
